@@ -35,10 +35,17 @@
 .ctabox h2{border:0;padding:0;margin:0 0 10px;color:#fff;font-size:1.15rem}
 .ctabox p{color:#c9c2b4}
 .art figure{margin:0 0 24px}.art figure img{width:100%;height:auto;max-height:420px;object-fit:cover;border-radius:4px;display:block}.art figcaption{font-size:.78rem;color:var(--sub);margin-top:6px}
-.collist{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}
-.collist a{display:block;background:#fff;border:1px solid #e3d9c8;border-radius:4px;padding:16px 18px;text-decoration:none;color:inherit}
-.collist b{display:block;font-size:1.02rem;margin-bottom:4px}
-.collist span{font-size:.88rem;color:var(--sub)}
+.collist{list-style:none;padding:0;margin:24px 0;display:grid;gap:18px;grid-template-columns:1fr}
+.collist li{margin:0}
+.collist a{display:block;background:#fff;border:1px solid #e3d9c8;border-radius:6px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.collist a:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(60,40,20,.12)}
+.collist img{width:100%;height:200px;object-fit:cover;display:block}
+.collist .txt{display:block;padding:16px 18px 18px}
+.collist b{display:block;font-size:1.05rem;line-height:1.6;margin-bottom:6px}
+.collist span{font-size:.88rem;color:var(--sub);line-height:1.7}
+.collist .more{display:block;margin-top:10px;font-size:.85rem;color:var(--accent);font-weight:700}
+@media(min-width:720px){.collist{grid-template-columns:1fr 1fr}.art.wide{max-width:960px}}
+.imgcredit{font-size:.75rem;color:var(--sub);margin-top:24px}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-3LCSC9T3TY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-3LCSC9T3TY");</script>
@@ -49,20 +56,21 @@
   <nav><a href="/#service">サービス</a><a href="/#price">料金</a><a href="/column/">コラム</a><a href="/#contact">お問い合わせ</a></nav>
 </div></header>
 <main>
-<div class="art">
+<div class="art wide">
 <h1>コラム</h1>
 <p>個人店のホームページ制作について、費用・流れ・載せる内容をわかりやすくまとめています。</p>
 <ul class="collist">
-<li><a href="/column/gbp-vs-homepage/"><b>Googleマップに載せるだけでは足りない？ホームページとGoogleビジネスプロフィールの違い</b><span>お店のGoogleマップ表示(Googleビジネスプロフィール)とホームページの役割の違いと、個人店が両方を持つ意味をわかりやすく解説します。千葉県など地域のお客様に見つけてもらうための考え方もご紹介します。</span></a></li>
-<li><a href="/column/not-seen/"><b>ホームページを作ったのに見られない｜個人店が最初にやるべき5つのこと</b><span>ホームページを作ったのにアクセスが増えない理由と、個人店が最初に取り組みたい5つの対策(基本情報・Googleへの登録・SNS連携・更新・口コミ導線)を解説します。</span></a></li>
-<li><a href="/column/menu-page/"><b>飲食店のホームページ メニューページの作り方｜写真・価格・アレルギー表記のコツ</b><span>飲食店のホームページで、メニューページを見やすく作るコツを解説します。写真の撮り方、価格の書き方、アレルギー表記、更新しやすい作り方までまとめました。</span></a></li>
-<li><a href="/column/homepage-cost/"><b>飲食店のホームページ制作費用はいくら？費用の内訳と安く抑えるコツ</b><span>飲食店のホームページ制作にかかる費用の内訳(制作費・ドメイン・サーバー・更新費)と、費用を抑える考え方を解説します。個人店向けの目安もご紹介します。</span></a></li>
-<li><a href="/column/sns-only/"><b>飲食店はInstagramだけでいい？ホームページが必要な理由</b><span>飲食店がInstagramなどのSNSだけで集客する場合の限界と、ホームページを持つメリットを解説します。SNSとホームページの役割分担もわかります。</span></a></li>
-<li><a href="/column/salon-portal/"><b>美容室のホームページとポータルサイトの違い｜どちらも必要？</b><span>美容室がホットペッパーなどのポータルサイトとは別に、自分のホームページを持つ意味を解説します。お店の雰囲気や技術を伝える公式サイトの役割がわかります。</span></a></li>
-<li><a href="/column/trimming-contents/"><b>トリミングサロンのホームページに載せたい項目｜初めての飼い主さん向け</b><span>トリミングサロン・ペットサロンのホームページに載せたい項目を解説します。料金表、初めての方へのご案内、予約・キャンセルルールなど、飼い主さんが安心できる内容をまとめました。</span></a></li>
-<li><a href="/column/flow-prepare/"><b>ホームページ制作の流れと、事前に準備するもの｜個人店向け</b><span>個人店がホームページ制作を依頼するときの流れと、事前に準備しておくとスムーズなもの(写真・営業情報・メニュー・想い)を解説します。</span></a></li>
-<li><a href="/column/basic-info-checklist/"><b>お店のホームページに載せる基本情報チェックリスト</b><span>飲食店・美容室・トリミングサロンなど、個人店のホームページに最低限載せておきたい基本情報をチェックリストにまとめました。</span></a></li>
+<li><a href="/column/gbp-vs-homepage/"><img src="/assets/photos/map.jpg" alt="スマートフォンの地図でお店を探している様子" width="1200" height="800" loading="eager"><span class="txt"><b>Googleマップに載せるだけでは足りない？ホームページとGoogleビジネスプロフィールの違い</b><span>お店のGoogleマップ表示(Googleビジネスプロフィール)とホームページの役割の違いと、個人店が両方を持つ意味をわかりやすく解説します。千葉県など地域のお客様に見つけてもらうための考え方もご紹介します。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/not-seen/"><img src="/assets/photos/samples.jpg" alt="のれんWebのサンプルサイト" width="1200" height="800" loading="lazy"><span class="txt"><b>ホームページを作ったのに見られない｜個人店が最初にやるべき5つのこと</b><span>ホームページを作ったのにアクセスが増えない理由と、個人店が最初に取り組みたい5つの対策(基本情報・Googleへの登録・SNS連携・更新・口コミ導線)を解説します。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/menu-page/"><img src="/assets/photos/food.jpg" alt="テーブルに並んだ料理" width="1200" height="800" loading="lazy"><span class="txt"><b>飲食店のホームページ メニューページの作り方｜写真・価格・アレルギー表記のコツ</b><span>飲食店のホームページで、メニューページを見やすく作るコツを解説します。写真の撮り方、価格の書き方、アレルギー表記、更新しやすい作り方までまとめました。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/homepage-cost/"><img src="/assets/photos/web.jpg" alt="パソコンでホームページを作っている様子" width="1200" height="800" loading="lazy"><span class="txt"><b>飲食店のホームページ制作費用はいくら？費用の内訳と安く抑えるコツ</b><span>飲食店のホームページ制作にかかる費用の内訳(制作費・ドメイン・サーバー・更新費)と、費用を抑える考え方を解説します。個人店向けの目安もご紹介します。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/sns-only/"><img src="/assets/photos/table.jpg" alt="お店のテーブル席" width="1200" height="800" loading="lazy"><span class="txt"><b>飲食店はInstagramだけでいい？ホームページが必要な理由</b><span>飲食店がInstagramなどのSNSだけで集客する場合の限界と、ホームページを持つメリットを解説します。SNSとホームページの役割分担もわかります。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/salon-portal/"><img src="/sample/salon/assets/salon.jpg" alt="美容室の店内" width="1200" height="800" loading="lazy"><span class="txt"><b>美容室のホームページとポータルサイトの違い｜どちらも必要？</b><span>美容室がホットペッパーなどのポータルサイトとは別に、自分のホームページを持つ意味を解説します。お店の雰囲気や技術を伝える公式サイトの役割がわかります。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/trimming-contents/"><img src="/assets/column/yorkshire.jpg" alt="ヨークシャーテリアの写真" width="1200" height="800" loading="lazy"><span class="txt"><b>トリミングサロンのホームページに載せたい項目｜初めての飼い主さん向け</b><span>トリミングサロン・ペットサロンのホームページに載せたい項目を解説します。料金表、初めての方へのご案内、予約・キャンセルルールなど、飼い主さんが安心できる内容をまとめました。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/flow-prepare/"><img src="/assets/photos/kitchen.jpg" alt="お店の厨房" width="1200" height="800" loading="lazy"><span class="txt"><b>ホームページ制作の流れと、事前に準備するもの｜個人店向け</b><span>個人店がホームページ制作を依頼するときの流れと、事前に準備しておくとスムーズなもの(写真・営業情報・メニュー・想い)を解説します。</span><span class="more">続きを読む →</span></span></a></li>
+<li><a href="/column/basic-info-checklist/"><img src="/assets/photos/carbonara.jpg" alt="パスタ料理" width="1200" height="800" loading="lazy"><span class="txt"><b>お店のホームページに載せる基本情報チェックリスト</b><span>飲食店・美容室・トリミングサロンなど、個人店のホームページに最低限載せておきたい基本情報をチェックリストにまとめました。</span><span class="more">続きを読む →</span></span></a></li>
 </ul>
+<p class="imgcredit">トリミングの記事の写真:Zakattakk,<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>(切り抜き・縮小あり)。そのほかの写真はCC0(著作権フリー)の素材です。</p>
 <p><a href="/">← のれんWeb トップページへ</a></p>
 </div>
 </main>
