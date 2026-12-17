@@ -22,3 +22,6 @@
 - [トリミングサロンのホームページに載せたい項目｜初めての飼い主さん向け](https://hpnoren-web.com/column/trimming-contents/)
 - [ホームページ制作の流れと、事前に準備するもの｜個人店向け](https://hpnoren-web.com/column/flow-prepare/)
 - [お店のホームページに載せる基本情報チェックリスト](https://hpnoren-web.com/column/basic-info-checklist/)
+- [Googleマップに載せるだけでは足りない？ホームページとGoogleビジネスプロフィールの違い](https://hpnoren-web.com/column/gbp-vs-homepage/)
+- [ホームページを作ったのに見られない｜個人店が最初にやるべき5つのこと](https://hpnoren-web.com/column/not-seen/)
+- [飲食店のホームページ メニューページの作り方｜写真・価格・アレルギー表記のコツ](https://hpnoren-web.com/column/menu-page/)
