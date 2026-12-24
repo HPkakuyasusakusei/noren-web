@@ -185,3 +185,14 @@ footer p{margin-top:10px}
   .float{right:12px;bottom:12px;padding:12px 18px}
   .moretable th{width:36%}
 }
+
+/* 背景画像 */
+.bg-worry{background:linear-gradient(rgba(247,243,234,.93),rgba(247,243,234,.93)),url(assets/photos/table.jpg) center/cover fixed}
+#how{background:linear-gradient(rgba(13,23,48,.86),rgba(13,23,48,.92)),url(assets/photos/dark.jpg) center/cover fixed}
+#price{background:linear-gradient(rgba(13,23,48,.9),rgba(13,23,48,.95)),url(assets/photos/wine.jpg) center/cover fixed}
+.contact{background:linear-gradient(135deg,rgba(13,23,48,.9),rgba(21,35,63,.82)),url(assets/photos/bar.jpg) center/cover fixed}
+.band{position:relative;padding:130px 0;text-align:center;color:#fff;background:linear-gradient(rgba(13,23,48,.45),rgba(13,23,48,.7)),var(--bg) center/cover fixed}
+.band .bk{font-family:"Noto Serif JP",serif;letter-spacing:.35em;color:#ffd75e;font-weight:700;font-size:.95rem}
+.band .bt{font-size:clamp(1.8rem,5vw,3.4rem);font-weight:900;line-height:1.5;margin:10px 0 30px;text-shadow:0 3px 18px rgba(0,0,0,.55)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,200,90,.18),transparent 45%);z-index:1}
+@media(max-width:900px){.bg-worry,#how,#price,.contact,.band{background-attachment:scroll}.band{padding:90px 0}}
