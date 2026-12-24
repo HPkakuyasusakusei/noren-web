@@ -1,0 +1,59 @@
+/* 新デザイン(2026-12-24): style.css の上に重ねて、業種ページ・コラムを新トップと同じ見た目にする */
+:root{--ink:#15233f;--ink2:#0d1730;--cream:#f7f3ea;--paper:#fff;--line:#e5e1d6;--accent:#d8432b;--accent-d:#b9351f;--gold:#c9a24b;--sub:#6b7280}
+body{background:#fff;line-height:1.85}
+a{color:var(--accent-d)}
+header{background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(6px)}
+header .wrap{height:72px;max-width:1280px}
+.logo{color:var(--ink);font-size:1.55rem;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
+.logo:before{content:"";display:inline-block;width:30px;height:30px;border-radius:4px;background:var(--ink) linear-gradient(var(--ink),var(--ink));box-shadow:inset 0 -3px 0 -0px var(--ink);position:relative;border-top:14px solid var(--ink);border-bottom:0;background:linear-gradient(to bottom,var(--accent) 0 3px,transparent 3px) 4px 11px/22px 3px no-repeat,var(--ink)}
+.logo span{color:var(--accent)}
+nav{display:flex;align-items:center}
+nav a{color:#222;font-size:.9rem;font-weight:500;letter-spacing:0;margin-left:26px}
+nav a:hover{color:var(--accent);border-color:transparent}
+nav a:last-child{background:var(--accent);color:#fff;padding:11px 22px;border-radius:999px;font-weight:700;box-shadow:0 4px 12px rgba(216,67,43,.35)}
+nav a:last-child:hover{background:var(--accent-d);color:#fff}
+.btn{background:var(--accent);border-radius:999px;padding:16px 38px;box-shadow:0 8px 22px rgba(216,67,43,.4);letter-spacing:.04em}
+.btn:hover{background:var(--accent-d)}
+.btn-icon{box-shadow:none}
+.eyebrow{color:#ffd75e;border-top-color:#ffd75e;font-weight:700}
+.label{font-family:"Noto Serif JP",serif;font-size:.85rem;letter-spacing:.25em;color:var(--accent)}
+.dark .label{color:var(--gold)}
+h2{font-family:"Noto Sans JP",sans-serif;font-weight:900;color:var(--ink);letter-spacing:.02em}
+.dark h2,.contactbg h2,.ctabox h2{color:#fff}
+.paper,.cream{background:var(--cream)}
+.dark,.contactbg{background:var(--ink)}
+.contactbg:before{background:linear-gradient(135deg,rgba(13,23,48,.95),rgba(21,35,63,.9))}
+.pg-hero{background-color:var(--ink2)!important;padding:130px 0 80px!important}
+.pg-hero:before{background:linear-gradient(100deg,rgba(13,23,48,.93) 10%,rgba(13,23,48,.55))!important}
+.pg-hero h1{font-family:"Noto Sans JP",sans-serif!important;font-weight:900!important;font-size:clamp(1.9rem,5vw,3.2rem)!important;line-height:1.4!important;text-shadow:0 3px 16px rgba(0,0,0,.4)}
+.pg-hero p{color:#eef0f6!important;font-size:1.05rem}
+.chk li,.items div{border:0!important;border-left:4px solid var(--accent)!important;border-radius:0!important;box-shadow:0 4px 14px rgba(0,0,0,.07)}
+.items h3{color:var(--ink)}
+h3{font-family:"Noto Sans JP",sans-serif;font-weight:900;color:var(--ink)}
+.sitecards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.sitecard{background:#fff;box-shadow:0 8px 26px rgba(0,0,0,.09);transition:.25s}
+.sitecard:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.16)}
+.skind{display:inline-block;background:var(--ink);color:#fff;font-size:.72rem;padding:3px 12px;margin:14px 16px 0}
+.sname{font-weight:900;color:var(--ink)}
+.sgo{color:var(--accent);font-weight:700}
+.pg-price b,.now{color:var(--ink)}
+.pg-price b{font-family:"Noto Serif JP",serif;font-size:2.2rem}
+.pg-faq details,details{border:1px solid var(--line)!important;border-radius:0!important;background:#fff}
+.pg-faq summary,summary{color:var(--ink)}
+summary:after{color:var(--accent)}
+.btn-copy{border-radius:999px}
+footer{background:#0a1226}
+/* コラム */
+.art{padding-top:120px!important}
+.art h1{font-family:"Noto Sans JP",sans-serif!important;font-weight:900;color:var(--ink);line-height:1.5!important}
+.art h2{font-family:"Noto Sans JP",sans-serif;font-weight:900;color:var(--ink);border-left:6px solid var(--accent)!important;background:var(--cream);padding:10px 14px!important;margin-top:44px!important}
+.art h3{border-bottom-color:var(--accent);color:var(--ink)}
+.art .box,.collist a{border:0!important;border-left:4px solid var(--gold)!important;border-radius:0!important;box-shadow:0 4px 14px rgba(0,0,0,.07)}
+.art figure img{border-radius:0!important}
+.ctabox{background:linear-gradient(135deg,var(--ink2),var(--ink))!important;border-radius:0!important;border-top:4px solid var(--gold)}
+.ctabox .btn{margin-top:6px}
+.collist a:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.14)}
+@media(max-width:900px){nav a:not(:last-child){display:none}header .wrap{height:62px}.art{padding-top:96px!important}}
+.btn.btn-icon{padding:0;width:54px;height:54px;border-radius:50%;box-shadow:none}
+.cta .btn.btn-icon{width:62px;height:62px}
+.sitecard .skind{display:table}
