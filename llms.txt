@@ -1,6 +1,6 @@
 # のれんWeb
 
-> 飲食店・美容室・トリミングサロンなど、個人店向けのホームページ制作サービス。5ページ構成・スマホ対応・Googleマップ埋め込みで制作費20,000円(税込)。全国対応、打ち合わせから納品までオンラインで完結します。運営は個人事業主(屋号: のれんWeb、代表: 中野 翔)です。
+> 飲食店・ラーメン店・居酒屋・美容室・ネイルサロン・整体院・トリミングサロンなど、個人店向けのホームページ制作サービス。5ページ構成・スマホ対応・Googleマップ埋め込みで制作費20,000円(税込)。全国対応、打ち合わせから納品までオンラインで完結します。運営は個人事業主(屋号: のれんWeb、代表: 中野 翔)です。
 
 ## 主な情報
 - サービス: 個人店向けホームページ制作(5ページ構成)
@@ -15,6 +15,11 @@
 - [飲食店のホームページ制作](https://hpnoren-web.com/restaurant/)
 - [美容室のホームページ制作](https://hpnoren-web.com/salon/)
 - [トリミングサロンのホームページ制作](https://hpnoren-web.com/trimming/)
+- [ラーメン店のホームページ制作](https://hpnoren-web.com/ramen/)
+- [居酒屋のホームページ制作](https://hpnoren-web.com/izakaya/)
+- [整体院・整骨院のホームページ制作](https://hpnoren-web.com/seitai/)
+- [ネイルサロンのホームページ制作](https://hpnoren-web.com/nail/)
+- [よくある質問(料金・進め方・ドメイン・WordPress)](https://hpnoren-web.com/faq/)
 - [コラム一覧(費用・流れ・載せる内容の解説)](https://hpnoren-web.com/column/)
 - [飲食店のホームページ制作費用はいくら？費用の内訳と安く抑えるコツ](https://hpnoren-web.com/column/homepage-cost/)
 - [飲食店はInstagramだけでいい？ホームページが必要な理由](https://hpnoren-web.com/column/sns-only/)
