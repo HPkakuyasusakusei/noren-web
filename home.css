@@ -196,3 +196,13 @@ footer p{margin-top:10px}
 .band .bt{font-size:clamp(1.8rem,5vw,3.4rem);font-weight:900;line-height:1.5;margin:10px 0 30px;text-shadow:0 3px 18px rgba(0,0,0,.55)}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,200,90,.18),transparent 45%);z-index:1}
 @media(max-width:900px){.bg-worry,#how,#price,.contact,.band{background-attachment:scroll}.band{padding:90px 0}}
+
+/* 業種一覧(トップ) */
+.igwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.igbox{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:6px;padding:22px 22px 18px;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.igbox h3{font-family:"Noto Serif JP",serif;color:var(--navy);font-size:1.15rem;margin:0 0 12px}
+.igbox p{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.igbox a{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.9rem;font-weight:500;color:var(--navy);background:var(--cream);transition:background .2s,color .2s}
+.igbox a:hover{background:var(--navy);color:#fff}
+.igmore{text-align:center;margin-top:32px}
+.igmore .hbtn{display:inline-block;padding:14px 34px}
