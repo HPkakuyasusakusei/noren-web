@@ -140,4 +140,28 @@
     <loc>https://hpnoren-web.com/column/menu-page/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
+  <url>
+    <loc>https://hpnoren-web.com/column/ramen-homepage/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hpnoren-web.com/column/izakaya-homepage/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hpnoren-web.com/column/cafe-homepage/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hpnoren-web.com/column/bakery-homepage/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
