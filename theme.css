@@ -66,3 +66,7 @@ footer{background:#0a1226}
 .hchips{list-style:none;display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px;padding:0}
 .hchips li{border:1px solid #ffd75e;color:#ffd75e;background:rgba(13,23,48,.45);padding:6px 16px;border-radius:999px;font-weight:700;font-size:.9rem}
 @media(max-width:900px){.pg-hero{min-height:0;padding:110px 0 60px!important}.pg-hero:before{background:linear-gradient(180deg,rgba(13,23,48,.8),rgba(13,23,48,.6))!important}}
+
+/* 業種ページ:カードの写真 */
+.items div{overflow:hidden}
+.items div img{display:block;width:calc(100% + 36px);max-width:none;height:auto;aspect-ratio:3/2;object-fit:cover;margin:-18px -18px 14px}
