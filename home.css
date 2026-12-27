@@ -211,3 +211,6 @@ footer p{margin-top:10px}
 .pricefold summary:after{content:""}
 .pricefold[open] summary:before{content:"−"}
 .pricefold .moretable{margin-top:0}
+.ctarow{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.cta.cta-icon{padding:0;width:64px;height:64px;justify-content:center;border-radius:50%}
+.cta.cta-ig{background:linear-gradient(45deg,#f09433,#dc2743 55%,#bc1888);box-shadow:none}
