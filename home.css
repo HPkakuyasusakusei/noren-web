@@ -206,3 +206,8 @@ footer p{margin-top:10px}
 .igbox a:hover{background:var(--navy);color:#fff}
 .igmore{text-align:center;margin-top:32px}
 .igmore .hbtn{display:inline-block;padding:14px 34px}
+.pricefold{max-width:860px;margin:12px auto 0}
+.pricefold summary:before{content:"+";background:var(--navy)}
+.pricefold summary:after{content:""}
+.pricefold[open] summary:before{content:"−"}
+.pricefold .moretable{margin-top:0}
